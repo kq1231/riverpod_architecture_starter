@@ -1,3 +1,5 @@
+> This starter is archived. Use [kq1231/flutter_riverpod_starter](https://github.com/kq1231/flutter_riverpod_starter) instead.
+
 # Riverpod Architecture Starter
 
 Start a Flutter app with the structure already decided. Clone this, rename it, and add your first feature.
